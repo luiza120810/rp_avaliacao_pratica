@@ -1,0 +1,9 @@
+
+        <h4>data</h4>
+        <h4>25 de novembro de 2026</h4>
+        <h4>horario</h4>
+        <h4>08h as 18h</h4>
+        <h4>local</h4>
+        <h4>centro de eventos tech</h4>
+
+        <h2>quero participar</h2>
